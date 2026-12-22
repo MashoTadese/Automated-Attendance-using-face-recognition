@@ -1,0 +1,17 @@
+# Core
+numpy>=1.26
+opencv-python>=4.9
+onnxruntime>=1.17
+insightface>=0.7.3
+
+# GUI
+customtkinter>=5.2
+Pillow>=10.0
+
+# Data & reports
+pandas>=2.0
+matplotlib>=3.8
+reportlab>=4.0
+
+# Security
+bcrypt>=4.0

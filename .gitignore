@@ -1,0 +1,29 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# InsightFace downloaded models
+.insightface/
+
+# Model files
+models/
+*.onnx
+*.zip
+
+# Local database
+database/*.db
+
+# Generated reports
+exports/
+reports/*.pdf
+
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
